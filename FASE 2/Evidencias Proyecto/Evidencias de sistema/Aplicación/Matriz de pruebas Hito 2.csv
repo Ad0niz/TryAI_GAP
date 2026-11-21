@@ -1,0 +1,436 @@
+﻿Capa;Entorno;Caso o comprobación;Resultado registrado;Fuente
+Backend;SQLite QA;test_admin_integration.AdminIntegrationTests.test_conflicting_existing_classification_is_not_silently_overwritten;passed;backend.json
+Backend;SQLite QA;test_admin_integration.AdminIntegrationTests.test_current_model_created_schema_is_compatible_with_additive_migration;passed;backend.json
+Backend;SQLite QA;test_admin_integration.AdminIntegrationTests.test_dry_run_then_classification_preserves_ids_answers_translations_and_maturity;passed;backend.json
+Backend;SQLite QA;test_admin_integration.AdminIntegrationTests.test_existing_head_adds_official_fields_preserves_every_original_value_and_app11;passed;backend.json
+Backend;SQLite QA;test_admin_integration.AdminIntegrationTests.test_fresh_area_seed_uses_same_official_mapping_and_keeps_ids_on_repeat;passed;backend.json
+Backend;SQLite QA;test_admin_integration.AdminIntegrationTests.test_incompatible_partial_schema_stops_before_adding_any_column;passed;backend.json
+Backend;SQLite QA;test_admin_integration.AdminIntegrationTests.test_missing_catalog_is_rejected_without_partial_updates;passed;backend.json
+Backend;SQLite QA;test_admin_integration.AdminIntegrationTests.test_real_chain_from_legacy_database_keeps_existing_revision_unchanged;passed;backend.json
+Backend;SQLite QA;test_admin_integration.AdminIntegrationTests.test_results_after_migration_and_real_backfill_use_english_values_with_stable_contract;passed;backend.json
+Backend;SQLite QA;test_admin_integration.AdminIntegrationTests.test_updater_protects_original_path_and_wrong_revision;passed;backend.json
+Backend;SQLite QA;test_area_progress.AreaProgressAPITests.test_deactivation_excludes_area_without_losing_answers_and_reactivation_restores_progress;passed;backend.json
+Backend;SQLite QA;test_area_progress.AreaProgressAPITests.test_free_plan_keeps_areas_locked_and_activation_gated;passed;backend.json
+Backend;SQLite QA;test_area_progress.AreaProgressAPITests.test_historical_answers_without_area_state_do_not_activate_area;passed;backend.json
+Backend;SQLite QA;test_area_progress.AreaProgressAPITests.test_individual_upsert_counts_registered_states_and_excludes_pending;passed;backend.json
+Backend;SQLite QA;test_area_progress.AreaProgressAPITests.test_no_active_areas_returns_zero;passed;backend.json
+Backend;SQLite QA;test_area_progress.AreaProgressAPITests.test_no_questions_returns_zero_even_with_stale_cached_progress;passed;backend.json
+Backend;SQLite QA;test_area_progress.AreaProgressAPITests.test_other_tenant_and_other_assessment_answers_do_not_contribute;passed;backend.json
+Backend;SQLite QA;test_area_progress.AreaProgressAPITests.test_zero_half_and_full_progress_from_persisted_answers;passed;backend.json
+Backend;SQLite QA;test_auth_refresh.AwareRefreshDateTests.test_postgresql_style_aware_dates_preserve_absolute_expiry;passed;backend.json
+Backend;SQLite QA;test_auth_refresh.RefreshAPITests.test_expired_and_exact_boundary_never_issue_or_revoke_tokens;passed;backend.json
+Backend;SQLite QA;test_auth_refresh.RefreshAPITests.test_unknown_and_revoked_tokens_remain_invalid;passed;backend.json
+Backend;SQLite QA;test_auth_refresh.RefreshAPITests.test_valid_sqlite_refresh_rotates_once_with_utc_expiry;passed;backend.json
+Backend;SQLite QA;test_english_seed.EnglishSeedTests.test_custom_english_and_custom_spanish_are_not_overwritten;passed;backend.json
+Backend;SQLite QA;test_english_seed.EnglishSeedTests.test_existing_fallback_repaired_in_place_without_operational_changes;passed;backend.json
+Backend;SQLite QA;test_english_seed.EnglishSeedTests.test_existing_valid_english_is_not_replaced;passed;backend.json
+Backend;SQLite QA;test_english_seed.EnglishSeedTests.test_fresh_seed_has_real_english_for_all_32_questions;passed;backend.json
+Backend;SQLite QA;test_english_seed.EnglishSeedTests.test_missing_english_translation_is_filled_without_recreating_question;passed;backend.json
+Backend;SQLite QA;test_english_seed.EnglishSeedTests.test_missing_source_kit_does_not_destroy_existing_translations;passed;backend.json
+Backend;SQLite QA;test_english_seed.EnglishSeedTests.test_repeat_preserves_all_values_and_ids;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_all_persisted_states_reserve_slots_including_pending;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_area_answers_do_not_consume_maturity_slots;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_concurrent_batches_cannot_both_claim_last_slot;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_concurrent_delegation_and_batch_cannot_both_claim_last_slot;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_concurrent_single_and_batch_cannot_both_claim_last_slot;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_configured_limit_is_used_instead_of_hardcoded_five;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_delegation_reserves_slot_and_sixth_question_is_rejected_before_email;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_duplicate_new_questions_use_one_slot_and_last_valid_value;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_duplicates_cannot_hide_six_distinct_questions;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_empty_batch_at_limit_keeps_response_contract;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_exact_limit_allowed_and_sixth_batch_rejected;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_existing_answer_can_be_delegated_at_limit_and_pro_is_unrestricted;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_invalid_items_keep_batch_failure_contract_and_do_not_consume_slots;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_legacy_over_limit_data_can_be_updated_but_not_extended;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_other_organization_answers_do_not_consume_slots_and_cross_tenant_is_forbidden;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_oversized_batch_is_rejected_without_saving_any_answers;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_pro_can_save_more_than_free_limit;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_rejected_mixed_batch_does_not_update_or_insert_any_answers;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_same_organization_assessments_have_independent_allowances;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_service_preflight_is_atomic_even_when_caller_catches_error;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_single_and_batch_share_allowance_and_same_error;passed;backend.json
+Backend;SQLite QA;test_free_answer_limit.FreeAnswerLimitTests.test_updates_at_limit_and_repeated_updates_do_not_use_extra_slots;passed;backend.json
+Backend;SQLite QA;test_invitation_migration.InvitationMigrationTests.test_compatible_with_create_all_development_database;passed;backend.json
+Backend;SQLite QA;test_invitation_migration.InvitationMigrationTests.test_existing_rows_preserved_and_legacy_tokens_require_resend;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_create_and_resend_reuse_disabled_and_role_guards;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_create_conflicting_recipient_has_no_writes_or_email;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_creation_accepts_existing_same_org_and_unassigned_accounts;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_creation_stores_only_hash_and_expiry_and_duplicate_active_rejected;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_existing_password_verified_never_replaced_and_membership_reused;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_existing_unassigned_account_activated_without_duplicate;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_expired_and_legacy_tokens_require_resend;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_expired_status_visible_in_team_and_can_create_replacement;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_failure_after_claim_rolls_back_account_membership_and_token;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_invalid_token_rejected_without_changes;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_member_in_same_area_is_not_overwritten;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_no_cross_org_move_disabled_reactivation_or_global_role_elevation;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_password_validation_and_extra_identity_fields_rejected;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_resend_conflict_preserves_existing_token_expiry_and_status;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_resend_rotates_expired_token_and_accepted_cannot_be_resent;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_used_token_does_not_issue_more_sessions_or_members;passed;backend.json
+Backend;SQLite QA;test_invitations.InvitationAPITests.test_valid_preview_does_not_consume_then_accepts_and_auth_me_has_org;passed;backend.json
+Backend;SQLite QA;test_leads.LeadIsolationTests.test_foreign_lead_is_indistinguishable_from_missing_and_exposes_no_data;passed;backend.json
+Backend;SQLite QA;test_leads.LeadIsolationTests.test_global_role_does_not_implicitly_bypass_tenant_scope;passed;backend.json
+Backend;SQLite QA;test_leads.LeadIsolationTests.test_no_authentication_is_rejected_before_returning_lead;passed;backend.json
+Backend;SQLite QA;test_leads.LeadIsolationTests.test_orphan_lead_cannot_be_read;passed;backend.json
+Backend;SQLite QA;test_leads.LeadIsolationTests.test_owner_reads_own_lead_with_unchanged_response;passed;backend.json
+Backend;SQLite QA;test_leads.LeadIsolationTests.test_public_creation_still_links_owner_org_and_allows_subsequent_read;passed;backend.json
+Backend;SQLite QA;test_leads.LeadIsolationTests.test_public_creation_validation_and_duplicates_remain_unchanged;passed;backend.json
+Backend;SQLite QA;test_leads.LeadIsolationTests.test_reverse_cross_tenant_read_also_rejected;passed;backend.json
+Backend;SQLite QA;test_leads.LeadIsolationTests.test_same_organization_access_does_not_add_role_restrictions;passed;backend.json
+Backend;SQLite QA;test_leads.LeadIsolationTests.test_unassigned_owner_can_read_own_lead_but_null_org_is_not_shared;passed;backend.json
+Backend;SQLite QA;test_magic_link_validation.MagicLinkValidationTests.test_existing_and_unknown_valid_email_have_identical_generic_response;passed;backend.json
+Backend;SQLite QA;test_magic_link_validation.MagicLinkValidationTests.test_invalid_email_does_not_bypass_identity_rate_limit;passed;backend.json
+Backend;SQLite QA;test_magic_link_validation.MagicLinkValidationTests.test_legacy_invalid_user_is_not_changed_and_reset_stays_generic;passed;backend.json
+Backend;SQLite QA;test_magic_link_validation.MagicLinkValidationTests.test_magic_link_valid_single_use_and_expired_contracts;passed;backend.json
+Backend;SQLite QA;test_magic_link_validation.MagicLinkValidationTests.test_malformed_emails_leave_every_table_unchanged;passed;backend.json
+Backend;SQLite QA;test_magic_link_validation.MagicLinkValidationTests.test_registration_already_rejects_malformed_email;passed;backend.json
+Backend;SQLite QA;test_magic_link_validation.MagicLinkValidationTests.test_reproduced_identifier_without_at_cannot_create_user_or_token;passed;backend.json
+Backend;SQLite QA;test_magic_link_validation.MagicLinkValidationTests.test_schema_rejects_missing_or_non_string_email_without_writes;passed;backend.json
+Backend;SQLite QA;test_magic_link_validation.MagicLinkValidationTests.test_service_rejects_before_any_database_operation;passed;backend.json
+Backend;SQLite QA;test_magic_link_validation.MagicLinkValidationTests.test_shared_syntax_and_corporate_policy_remain_separate;passed;backend.json
+Backend;SQLite QA;test_magic_link_validation.MagicLinkValidationTests.test_trim_case_and_existing_identity_are_preserved;passed;backend.json
+Backend;SQLite QA;test_magic_link_validation.MagicLinkValidationTests.test_valid_magic_link_rate_limit_remains_five_requests;passed;backend.json
+Backend;SQLite QA;test_magic_link_validation.MagicLinkValidationTests.test_valid_personal_and_corporate_emails_still_receive_202;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_a_former_signup_owner_invited_as_leader_is_never_promoted;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_ambiguous_legacy_ownership_never_promotes_arbitrary_user;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_authentication_is_required;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_client_with_active_admin_membership_manages_all_scopes;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_documents_validate_question_scope_before_upload_and_filter_reads;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_forbidden_batch_is_atomic_even_with_invalid_value_or_duplicate;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_foreign_membership_does_not_grant_local_scope;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_global_admin_and_unassigned_org_user_do_not_gain_org_admin;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_global_results_are_restricted_and_free_paywall_remains;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_inactive_area_blocks_writes_but_preserves_historical_records;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_leader_cannot_manage_global_team_config_or_activation;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_leader_delegates_only_own_questions;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_leader_only_answers_enabled_assigned_area;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_leader_reads_only_assigned_answers_and_areas;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_legacy_owner_requires_unique_lead_and_no_membership_override;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_matrix_and_vectors_exclude_inactive_area_then_restore_unchanged_answers;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_multiple_active_areas_and_inactive_memberships;passed;backend.json
+Backend;SQLite QA;test_organization_access.OrganizationAccessTests.test_valid_batch_spans_assigned_areas_and_preserves_duplicate_contract;passed;backend.json
+Backend;SQLite QA;test_organizations.OrganizationAPITests.test_get_returns_legal_fields;passed;backend.json
+Backend;SQLite QA;test_organizations.OrganizationAPITests.test_other_tenant_get_and_patch_are_forbidden;passed;backend.json
+Backend;SQLite QA;test_organizations.OrganizationAPITests.test_patch_cannot_modify_plan_or_identity;passed;backend.json
+Backend;SQLite QA;test_organizations.OrganizationAPITests.test_patch_persists_for_next_get_and_can_clear_optional_fields;passed;backend.json
+Backend;SQLite QA;test_password_auth.EmailPrivacyTests.test_limiter_window_expires_and_keeps_no_raw_identities;passed;backend.json
+Backend;SQLite QA;test_password_auth.EmailPrivacyTests.test_sensitive_emails_never_use_console_fallback_even_in_dev;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_duplicate_registration_tokens_cannot_create_second_org;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_email_templates_four_languages_and_sensitive_delivery;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_existing_org_registration_is_generic_and_unchanged;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_expired_reset_does_not_change_password_or_sessions;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_inactive_account_cannot_consume_a_previous_recovery_link;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_invalid_reset_confirmation_and_length_dont_consume_token;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_invitation_password_can_login_without_changing_membership;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_legacy_no_org_account_reused_without_password_overwrite;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_login_normalizes_email_and_refresh_rotates;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_login_wrong_unknown_passwordless_and_disabled_indistinguishable;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_magic_link_remains_available_and_single_use;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_password_login_fails_closed_for_two_factor;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_passwordless_user_can_set_password_and_preserves_tenant;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_rate_limit_login_and_email_requests;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_recovery_cannot_cross_tenant_or_change_roles;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_recovery_delivery_is_deferred_without_disclosing_account_existence;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_registration_and_recovery_reject_expiry_exactly_at_now;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_registration_expiry_and_cross_purpose;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_registration_requires_email_verification_and_preserves_validation;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_reset_request_generic_for_missing_inactive_and_existing;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_reset_revokes_all_refresh_and_outstanding_links_once;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_reset_token_is_not_a_magic_or_registration_token;passed;backend.json
+Backend;SQLite QA;test_password_auth.PasswordAuthTests.test_verified_registration_no_org_or_session_before_completion_and_login;passed;backend.json
+Backend;SQLite QA;test_result_area_scores.AreaResultTests.test_cross_tenant_results_forbidden;passed;backend.json
+Backend;SQLite QA;test_result_area_scores.AreaResultTests.test_empty_answers_show_no_fake_areas;passed;backend.json
+Backend;SQLite QA;test_result_area_scores.AreaResultTests.test_real_averages_exclude_unanswered_by_query_and_keep_missing_as_none;passed;backend.json
+Backend;SQLite QA;test_result_area_scores.AreaResultTests.test_results_use_own_assessment_and_have_no_sample_priorities;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsFormulaTests.test_all_five_vectors_use_simple_mean_divided_by_five;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsFormulaTests.test_category_name_normalization_does_not_map_questions;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsFormulaTests.test_classification_precedes_rounding;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsFormulaTests.test_empty_catalog_unknown_areas_and_blocks_never_create_coordinates;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsFormulaTests.test_incomplete_answers_and_missing_blocks_produce_coverage_not_points;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsFormulaTests.test_quadrants_and_both_exact_thresholds;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsFormulaTests.test_readiness_pools_answers_not_block_averages_and_pain_is_not_reversed;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsFormulaTests.test_unknown_mapping_and_non_numeric_answers_are_not_inferred;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsFormulaTests.test_vector_groups_are_independent_and_missing_is_none;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsIntegrationTests.test_foreign_organization_is_forbidden_and_other_assessment_answers_do_not_leak;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsIntegrationTests.test_free_cannot_request_new_metrics_and_preview_whitelist_is_unchanged;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsIntegrationTests.test_integrated_model_reads_real_classification_without_fake_area_scores;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsIntegrationTests.test_maturity_without_official_mapping_stays_pending_and_is_not_inferred;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsIntegrationTests.test_official_english_mapping_keeps_api_keys_and_ignores_other_assessments;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsIntegrationTests.test_official_weight_fields_do_not_change_vector_or_matrix_formulas;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsIntegrationTests.test_only_numeric_answered_states_count_and_incomplete_area_is_not_plotted;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsIntegrationTests.test_six_numeric_answers_cannot_publish_even_if_all_high;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsIntegrationTests.test_six_question_catalog_is_not_a_complete_official_area;passed;backend.json
+Backend;SQLite QA;test_result_metrics.MetricsIntegrationTests.test_unknown_and_null_vector_types_report_mapping_gap_without_guessing;passed;backend.json
+Backend;SQLite QA;test_result_preview.ResultPreviewTests.test_client_cannot_use_consultant_routes_to_bypass_paywall;passed;backend.json
+Backend;SQLite QA;test_result_preview.ResultPreviewTests.test_cross_tenant_access_is_forbidden_and_other_answers_do_not_affect_preview;passed;backend.json
+Backend;SQLite QA;test_result_preview.ResultPreviewTests.test_free_cannot_force_details_or_reports_with_query_parameters;passed;backend.json
+Backend;SQLite QA;test_result_preview.ResultPreviewTests.test_free_one_through_five_answers_uses_real_scores_without_missing_zeros;passed;backend.json
+Backend;SQLite QA;test_result_preview.ResultPreviewTests.test_free_without_answers_has_no_zero_score;passed;backend.json
+Backend;SQLite QA;test_result_preview.ResultPreviewTests.test_non_numeric_states_and_area_answers_do_not_contribute;passed;backend.json
+Backend;SQLite QA;test_result_preview.ResultPreviewTests.test_preview_does_not_expose_details_even_for_legacy_free_with_twenty_answers;passed;backend.json
+Backend;SQLite QA;test_result_preview.ResultPreviewTests.test_preview_requires_authentication;passed;backend.json
+Backend;SQLite QA;test_result_preview.ResultPreviewTests.test_preview_reuses_equal_dimension_average_and_keeps_details_identical_for_pro;passed;backend.json
+Backend;SQLite QA;test_result_preview.ResultPreviewTests.test_real_organization_plan_controls_access_even_when_assessment_plan_is_stale;passed;backend.json
+Backend;SQLite QA;test_reviews.ReviewAPITests.test_cross_organization_access_also_denied_in_reverse;passed;backend.json
+Backend;SQLite QA;test_reviews.ReviewAPITests.test_cross_organization_list_detail_and_rating_are_forbidden;passed;backend.json
+Backend;SQLite QA;test_reviews.ReviewAPITests.test_empty_assessment_returns_empty_list;passed;backend.json
+Backend;SQLite QA;test_reviews.ReviewAPITests.test_free_keeps_history_readable_but_cannot_create;passed;backend.json
+Backend;SQLite QA;test_reviews.ReviewAPITests.test_global_consultant_role_does_not_grant_cross_tenant_access;passed;backend.json
+Backend;SQLite QA;test_reviews.ReviewAPITests.test_individual_review_keeps_existing_detail_contract;passed;backend.json
+Backend;SQLite QA;test_reviews.ReviewAPITests.test_invalid_modes_ratings_and_cross_tenant_creation_stay_rejected;passed;backend.json
+Backend;SQLite QA;test_reviews.ReviewAPITests.test_list_requires_valid_assessment_identifier;passed;backend.json
+Backend;SQLite QA;test_reviews.ReviewAPITests.test_missing_assessment_and_review_return_404;passed;backend.json
+Backend;SQLite QA;test_reviews.ReviewAPITests.test_multiple_reviews_are_scoped_and_ordered_by_date_then_id;passed;backend.json
+Backend;SQLite QA;test_reviews.ReviewAPITests.test_pro_creation_appears_in_list_without_assigning_consultant;passed;backend.json
+Backend;SQLite QA;test_reviews.ReviewAPITests.test_rating_own_review_preserves_values_and_average;passed;backend.json
+Backend;SQLite QA;test_reviews.ReviewAPITests.test_unauthenticated_requests_cannot_list_read_create_or_rate;passed;backend.json
+Frontend;Vitest QA;client.test.ts / API client â€” error envelope parses {error:{code,message,field,request_id}} into ApiError;passed;frontend.json
+Frontend;Vitest QA;client.test.ts / API client â€” error envelope throws NETWORK_ERROR when fetch fails;passed;frontend.json
+Frontend;Vitest QA;client.test.ts / API client â€” error envelope sends Authorization and Accept-Language headers;passed;frontend.json
+Frontend;Vitest QA;client.test.ts / API client â€” 401 refresh rotation refreshes once and retries the original request;passed;frontend.json
+Frontend;Vitest QA;client.test.ts / API client â€” 401 refresh rotation clears tokens and fires the session-expired handler when refresh fails;passed;frontend.json
+Frontend;Vitest QA;client.test.ts / API client â€” 401 refresh rotation does not retry token-less auth endpoints on 401;passed;frontend.json
+Frontend;Vitest QA;OrganizationAccess.test.tsx / blocks global actions for a leader with translated feedback in es;passed;frontend.json
+Frontend;Vitest QA;OrganizationAccess.test.tsx / blocks global actions for a leader with translated feedback in en;passed;frontend.json
+Frontend;Vitest QA;OrganizationAccess.test.tsx / blocks global actions for a leader with translated feedback in de;passed;frontend.json
+Frontend;Vitest QA;OrganizationAccess.test.tsx / blocks global actions for a leader with translated feedback in pt;passed;frontend.json
+Frontend;Vitest QA;OrganizationAccess.test.tsx / allows a client with organizational admin membership;passed;frontend.json
+Frontend;Vitest QA;OrganizationAccess.test.tsx / does not substitute the global admin role for organizational permissions;passed;frontend.json
+Frontend;Vitest QA;OrganizationAccess.test.tsx / allows each assigned area and rejects foreign areas;passed;frontend.json
+Frontend;Vitest QA;OrganizationAccess.test.tsx / does not mount protected content while permissions load;passed;frontend.json
+Frontend;Vitest QA;OrganizationAccess.test.tsx / fails closed when the permissions endpoint returns 403;passed;frontend.json
+Frontend;Vitest QA;OrganizationAccess.test.tsx / never reuses permissions from the previous account;passed;frontend.json
+Frontend;Vitest QA;OrganizationAccess.test.tsx / hides activation controls and unassigned areas from leaders;passed;frontend.json
+Frontend;Vitest QA;OrganizationAccess.test.tsx / handles a 403 after permissions change during an admin action;passed;frontend.json
+Frontend;Vitest QA;i18n.test.ts / i18n loads all 4 locales with both namespaces;passed;frontend.json
+Frontend;Vitest QA;i18n.test.ts / i18n translation key parity: es vs en/de/pt;passed;frontend.json
+Frontend;Vitest QA;i18n.test.ts / i18n qbank key parity: es vs en/de/pt;passed;frontend.json
+Frontend;Vitest QA;i18n.test.ts / i18n resolves core keys in every locale;passed;frontend.json
+Frontend;Vitest QA;answers.test.ts / answers: batch payload construction toBatchItems sends answered values and nulls for idk/delegated;passed;frontend.json
+Frontend;Vitest QA;answers.test.ts / answers: batch payload construction toBatchItems ignores unknown ids and rejects out-of-range values;passed;frontend.json
+Frontend;Vitest QA;answers.test.ts / answers: batch payload construction mergeServerAnswers normalizes the server list shape;passed;frontend.json
+Frontend;Vitest QA;answers.test.ts / answers: scoring averageScore only averages numeric answers;passed;frontend.json
+Frontend;Vitest QA;answers.test.ts / answers: scoring countAnswered counts any recorded state;passed;frontend.json
+Frontend;Vitest QA;answers.test.ts / answers: scoring levelIndex bucketizes the 0-5 score;passed;frontend.json
+Frontend;Vitest QA;documents.test.ts / document validation (1 GB client-side cap) accepts a file exactly at the 1 GB limit;passed;frontend.json
+Frontend;Vitest QA;documents.test.ts / document validation (1 GB client-side cap) rejects a file one byte over the 1 GB limit;passed;frontend.json
+Frontend;Vitest QA;documents.test.ts / document validation (1 GB client-side cap) rejects unsupported mime types regardless of size;passed;frontend.json
+Frontend;Vitest QA;documents.test.ts / document validation (1 GB client-side cap) accepts every backend-supported type;passed;frontend.json
+Frontend;Vitest QA;documents.test.ts / document validation (1 GB client-side cap) flags files above the dev-backend 25 MB cap for the warning hint;passed;frontend.json
+Frontend;Vitest QA;documents.test.ts / documentKind maps mime types to icon kinds;passed;frontend.json
+Frontend;Vitest QA;documents.test.ts / formatBytes formats across units;passed;frontend.json
+Frontend;Vitest QA;leadForm.test.ts / lead form validation accepts a complete corporate submission;passed;frontend.json
+Frontend;Vitest QA;leadForm.test.ts / lead form validation rejects free email providers;passed;frontend.json
+Frontend;Vitest QA;leadForm.test.ts / lead form validation rejects malformed emails;passed;frontend.json
+Frontend;Vitest QA;leadForm.test.ts / lead form validation flags missing required fields and terms;passed;frontend.json
+Frontend;Vitest QA;leadForm.test.ts / lead form validation flags invalid vs free-provider emails with different messages;passed;frontend.json
+Frontend;Vitest QA;leadForm.test.ts / lead API error mapping maps LEAD_EMAIL_FREE_PROVIDER to the email field;passed;frontend.json
+Frontend;Vitest QA;leadForm.test.ts / lead API error mapping maps LEAD_ALREADY_EXISTS with a login suggestion;passed;frontend.json
+Frontend;Vitest QA;leadForm.test.ts / lead API error mapping maps TERMS_NOT_ACCEPTED to the terms field;passed;frontend.json
+Frontend;Vitest QA;leadForm.test.ts / lead API error mapping falls back to the generic error for unknown codes;passed;frontend.json
+Frontend;Vitest QA;paymentFlow.test.ts / idempotency-key generation produces RFC4122 v4 UUIDs;passed;frontend.json
+Frontend;Vitest QA;paymentFlow.test.ts / idempotency-key generation generates a unique key per attempt;passed;frontend.json
+Frontend;Vitest QA;paymentFlow.test.ts / mock checkout URL parsing detects and parses the dev mock session;passed;frontend.json
+Frontend;Vitest QA;paymentFlow.test.ts / mock checkout URL parsing rejects real Stripe URLs and malformed markers;passed;frontend.json
+Frontend;Vitest QA;paymentFlow.test.ts / payment status polling stops as soon as the payment succeeds;passed;frontend.json
+Frontend;Vitest QA;paymentFlow.test.ts / payment status polling stops on a terminal failure without exhausting attempts;passed;frontend.json
+Frontend;Vitest QA;paymentFlow.test.ts / payment status polling returns the last known status when attempts run out;passed;frontend.json
+Frontend;Vitest QA;paymentFlow.test.ts / payment status polling treats canceled as a final status;passed;frontend.json
+Frontend;Vitest QA;planGate.test.ts / plan gating UI logic detects 402 PLAN_UPGRADE_REQUIRED responses;passed;frontend.json
+Frontend;Vitest QA;planGate.test.ts / plan gating UI logic free limit only applies to the free plan;passed;frontend.json
+Frontend;Vitest QA;planGate.test.ts / plan gating UI logic pro users can always answer;passed;frontend.json
+Frontend;Vitest QA;planGate.test.ts / plan gating UI logic free users can answer below the limit but not beyond;passed;frontend.json
+Frontend;Vitest QA;planGate.test.ts / plan gating UI logic re-answering an already-answered question is always allowed;passed;frontend.json
+Frontend;Vitest QA;quote.test.ts / quote calculation base package only â†’ subtotal equals base price, no extras;passed;frontend.json
+Frontend;Vitest QA;quote.test.ts / quote calculation adds one line per concept with backend-identical amounts;passed;frontend.json
+Frontend;Vitest QA;quote.test.ts / quote calculation sessions of inactive areas are never charged;passed;frontend.json
+Frontend;Vitest QA;quote.test.ts / quote calculation applies the distributor discount over the subtotal;passed;frontend.json
+Frontend;Vitest QA;quote.test.ts / quote calculation rounds discount to two decimals;passed;frontend.json
+Frontend;Vitest QA;quote.test.ts / quote calculation omits zero-amount lines;passed;frontend.json
+Frontend;Vitest QA;quote.test.ts / session bounds and profiles validates 0..3 sessions per area;passed;frontend.json
+Frontend;Vitest QA;quote.test.ts / session bounds and profiles self-service vs asesorado profile detection;passed;frontend.json
+Frontend;Vitest QA;reviewRating.test.ts / review rating validation accepts integer scores from 1 to 5 only;passed;frontend.json
+Frontend;Vitest QA;reviewRating.test.ts / review rating validation requires all three dimensions;passed;frontend.json
+Frontend;Vitest QA;reviewRating.test.ts / review rating validation computes the one-decimal average like the backend;passed;frontend.json
+Frontend;Vitest QA;roles.test.tsx / consultant route guard canAccessConsultant allows only the consultant role;passed;frontend.json
+Frontend;Vitest QA;roles.test.tsx / consultant route guard renders the console for consultants;passed;frontend.json
+Frontend;Vitest QA;roles.test.tsx / consultant route guard redirects clients away from /consultant;passed;frontend.json
+Frontend;Vitest QA;roles.test.tsx / consultant route guard redirects admins (backend is consultant-only too);passed;frontend.json
+Frontend;Vitest QA;InviteAccept.test.tsx / APP-11 public invitation acceptance loads without auth, accepts and persists session + organization, clears old query data;passed;frontend.json
+Frontend;Vitest QA;InviteAccept.test.tsx / APP-11 public invitation acceptance shows INVITE_TOKEN_INVALID without a password form;passed;frontend.json
+Frontend;Vitest QA;InviteAccept.test.tsx / APP-11 public invitation acceptance shows INVITE_TOKEN_EXPIRED without a password form;passed;frontend.json
+Frontend;Vitest QA;InviteAccept.test.tsx / APP-11 public invitation acceptance shows INVITE_ALREADY_ACCEPTED without a password form;passed;frontend.json
+Frontend;Vitest QA;InviteAccept.test.tsx / APP-11 public invitation acceptance shows INVITE_ACCOUNT_CONFLICT without a password form;passed;frontend.json
+Frontend;Vitest QA;InviteAccept.test.tsx / APP-11 public invitation acceptance shows INVITE_ACCOUNT_DISABLED without a password form;passed;frontend.json
+Frontend;Vitest QA;InviteAccept.test.tsx / APP-11 public invitation acceptance validates password length and confirmation before sending;passed;frontend.json
+Frontend;Vitest QA;InviteAccept.test.tsx / APP-11 public invitation acceptance recovers from a preview network failure;passed;frontend.json
+Frontend;Vitest QA;InviteAccept.test.tsx / APP-11 public invitation acceptance handles a token expiring between preview and submit;passed;frontend.json
+Frontend;Vitest QA;InviteAccept.test.tsx / APP-11 public invitation acceptance keeps form entries after a transient submit error and permits retry;passed;frontend.json
+Frontend;Vitest QA;InviteAccept.test.tsx / APP-11 public invitation acceptance uses existing password without offering to replace it;passed;frontend.json
+Frontend;Vitest QA;InviteAccept.test.tsx / APP-11 public invitation acceptance prevents duplicate submissions while accepting;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication renders password, magic and recovery choices in es;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication renders password, magic and recovery choices in en;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication renders password, magic and recovery choices in de;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication renders password, magic and recovery choices in pt;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication logs in and stores only session data, never the password;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication translates login errors and hides server details in es;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication translates login errors and hides server details in en;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication translates login errors and hides server details in de;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication translates login errors and hides server details in pt;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication preserves magic sign-in without sending a password;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication requests email verification before showing the signup form;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication binds signup to the verified email and strips the token from the address;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication submits a verified signup, validates confirmation and replaces a previous session;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication renders invalid signup links safely in es;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication renders invalid signup links safely in en;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication renders invalid signup links safely in de;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication renders invalid signup links safely in pt;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication shows generic recovery request confirmation in es;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication shows generic recovery request confirmation in en;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication shows generic recovery request confirmation in de;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication shows generic recovery request confirmation in pt;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication validates confirmation without consuming the reset token, then clears the session;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication translates expired recovery links in es;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication translates expired recovery links in en;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication translates expired recovery links in de;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication translates expired recovery links in pt;passed;frontend.json
+Frontend;Vitest QA;PasswordAuth.test.tsx / Password authentication maps sensitive errors safely and preserves role destinations;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-06 result preview and paywall shows a real provisional Free score and paywall in es without requesting details;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-06 result preview and paywall shows a real provisional Free score and paywall in en without requesting details;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-06 result preview and paywall shows a real provisional Free score and paywall in de without requesting details;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-06 result preview and paywall shows a real provisional Free score and paywall in pt without requesting details;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-06 result preview and paywall shows absence of numeric data instead of a zero or complete diagnosis;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-06 result preview and paywall renders full results and PDF for a server-authorized Pro even with a stale Free assessment plan;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-06 result preview and paywall does not expose cached Pro results to a Free preview even if the local plan claims Pro;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-06 result preview and paywall hides cached details if the detailed API rejects access during a plan change;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-06 result preview and paywall does not fetch details if preview authorization fails;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-06 result preview and paywall refreshes access after the existing payment flow updates the assessment plan;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-14 individual initiatives hides the empty initiative section in es for Pro;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-14 individual initiatives hides the empty initiative section in en for Pro;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-14 individual initiatives hides the empty initiative section in de for Pro;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-14 individual initiatives hides the empty initiative section in pt for Pro;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-14 individual initiatives shows future initiatives supplied by the backend without generating others;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-14 labels follow the active interface language translates cached Spanish API labels in es without changing data;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-14 labels follow the active interface language translates cached Spanish API labels in en without changing data;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-14 labels follow the active interface language translates cached Spanish API labels in de without changing data;passed;frontend.json
+Frontend;Vitest QA;Results.test.tsx / APP-14 labels follow the active interface language translates cached Spanish API labels in pt without changing data;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / APP-17 review history shows an empty assessment and request form in es;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / APP-17 review history shows an empty assessment and request form in en;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / APP-17 review history shows an empty assessment and request form in de;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / APP-17 review history shows an empty assessment and request form in pt;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / APP-17 review history discovers multiple reviews and opens their details without trusting a legacy browser ID;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / APP-17 review history finds existing reviews again after reopening with no saved review identifier;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / APP-17 review history creates a review, refreshes the server history and opens the new detail;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / APP-17 review history handles the existing Pro requirement without hiding the empty history;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / APP-17 review history recovers the server history when another session already requested a review;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / APP-17 review history handles list HTTP 403 without a request form or detail;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / APP-17 review history handles list HTTP 404 without a request form or detail;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / APP-17 review history handles detail HTTP 403 while keeping the authorized history;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / APP-17 review history handles detail HTTP 404 while keeping the authorized history;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / APP-17 review history shows loading and permits retry after a list failure;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / APP-17 review history does not expose cached history or detail before authorization is revalidated;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / APP-17 review history clears the visible detail when the user and assessment change;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / allows a new request when every historical review is completed;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / preserves consultant rating from an opened historical review;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / Review uses the current brand shows Klertech without placeholders in es;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / Review uses the current brand shows Klertech without placeholders in en;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / Review uses the current brand shows Klertech without placeholders in de;passed;frontend.json
+Frontend;Vitest QA;Review.test.tsx / Review uses the current brand shows Klertech without placeholders in pt;passed;frontend.json
+Frontend;Vitest QA;Settings.test.tsx / Settings organization profile waits for session hydration, then loads the real organization and legal fields;passed;frontend.json
+Frontend;Vitest QA;Settings.test.tsx / Settings organization profile explains a missing organization and an unauthenticated session;passed;frontend.json
+Frontend;Vitest QA;Settings.test.tsx / Settings organization profile PATCHes only edited fields, clears nullable fields and displays the server response after reload;passed;frontend.json
+Frontend;Vitest QA;Settings.test.tsx / Settings organization profile allows retrying a failed GET;passed;frontend.json
+Frontend;Vitest QA;Settings.test.tsx / Settings organization profile keeps edits after a failed PATCH and permits retrying;passed;frontend.json
+Frontend;Vitest QA;Settings.test.tsx / Settings organization profile still displays organization data if metadata fails and retries catalogs independently;passed;frontend.json
+Frontend;Vitest QA;Settings.test.tsx / Settings organization profile does not show a previous tenant when its pending GET completes;passed;frontend.json
+Frontend;Vitest QA;Settings.test.tsx / Settings organization profile blocks blank names and editing while saving;passed;frontend.json
+Frontend;Vitest QA;Settings.test.tsx / Settings organization profile preserves language and theme controls without resetting unsaved edits;passed;frontend.json
+Frontend;Vitest QA;Team.test.tsx / APP-11 organizer invitation errors translates 'create' conflicts in 'es' without showing backend details;passed;frontend.json
+Frontend;Vitest QA;Team.test.tsx / APP-11 organizer invitation errors translates 'resend' conflicts in 'es' without showing backend details;passed;frontend.json
+Frontend;Vitest QA;Team.test.tsx / APP-11 organizer invitation errors translates 'create' conflicts in 'en' without showing backend details;passed;frontend.json
+Frontend;Vitest QA;Team.test.tsx / APP-11 organizer invitation errors translates 'resend' conflicts in 'en' without showing backend details;passed;frontend.json
+Frontend;Vitest QA;Team.test.tsx / APP-11 organizer invitation errors translates 'create' conflicts in 'de' without showing backend details;passed;frontend.json
+Frontend;Vitest QA;Team.test.tsx / APP-11 organizer invitation errors translates 'resend' conflicts in 'de' without showing backend details;passed;frontend.json
+Frontend;Vitest QA;Team.test.tsx / APP-11 organizer invitation errors translates 'create' conflicts in 'pt' without showing backend details;passed;frontend.json
+Frontend;Vitest QA;Team.test.tsx / APP-11 organizer invitation errors translates 'resend' conflicts in 'pt' without showing backend details;passed;frontend.json
+Frontend;Vitest QA;Team.test.tsx / APP-11 organizer invitation errors uses a localized generic message for an unknown resend error;passed;frontend.json
+Frontend;Vitest QA;ReportDocument.test.tsx / executive PDF real rendering renders vectors, matrix and coverage in es without altering server values;passed;frontend.json
+Frontend;Vitest QA;ReportDocument.test.tsx / executive PDF real rendering renders vectors, matrix and coverage in en without altering server values;passed;frontend.json
+Frontend;Vitest QA;ReportDocument.test.tsx / executive PDF real rendering renders vectors, matrix and coverage in de without altering server values;passed;frontend.json
+Frontend;Vitest QA;ReportDocument.test.tsx / executive PDF real rendering renders vectors, matrix and coverage in pt without altering server values;passed;frontend.json
+Frontend;Vitest QA;ReportDocument.test.tsx / executive PDF real rendering still renders an individual initiative when supplied by the backend;passed;frontend.json
+Frontend;Vitest QA;reportI18n.test.ts / PDF content localization localizes cached Spanish results into es without changing data;passed;frontend.json
+Frontend;Vitest QA;reportI18n.test.ts / PDF content localization localizes cached Spanish results into en without changing data;passed;frontend.json
+Frontend;Vitest QA;reportI18n.test.ts / PDF content localization localizes cached Spanish results into de without changing data;passed;frontend.json
+Frontend;Vitest QA;reportI18n.test.ts / PDF content localization localizes cached Spanish results into pt without changing data;passed;frontend.json
+Frontend;Vitest QA;reportI18n.test.ts / PDF content localization recognizes levels and area aliases from every backend locale, without recalculating levels;passed;frontend.json
+Frontend;Vitest QA;reportI18n.test.ts / PDF content localization preserves real initiative text and metrics while translating known system labels;passed;frontend.json
+Frontend;Vitest QA;reportI18n.test.ts / PDF content localization handles regional locale and empty results using localized fallbacks;passed;frontend.json
+Frontend;Vitest QA;ReportPdf.test.tsx / PDF download language wiring passes translated data to ReportDocument after changing UI language with unchanged API results;passed;frontend.json
+Frontend;Vitest QA;assessmentStore.test.ts / assessment store ignores an earlier organization response after the session is cleared;passed;frontend.json
+Frontend;Vitest QA;assessmentStore.test.ts / assessment store load() fetches GET /assessments/current and becomes ready;passed;frontend.json
+Frontend;Vitest QA;assessmentStore.test.ts / assessment store load() maps 404 ASSESSMENT_NOT_FOUND to status missing;passed;frontend.json
+Frontend;Vitest QA;assessmentStore.test.ts / assessment store load() without tokens is a no-op (idle);passed;frontend.json
+Frontend;Vitest QA;assessmentStore.test.ts / assessment store clear() drops the cached assessment;passed;frontend.json
+Frontend;Vitest QA;authStore.test.ts / auth store does not overwrite an accepted invitation with a previous in-flight profile;passed;frontend.json
+Frontend;Vitest QA;authStore.test.ts / auth store verify() stores tokens and authenticates the user;passed;frontend.json
+Frontend;Vitest QA;authStore.test.ts / auth store hydrate() restores the session via GET /auth/me;passed;frontend.json
+Frontend;Vitest QA;authStore.test.ts / auth store hydrate() without tokens becomes unauthenticated;passed;frontend.json
+Frontend;Vitest QA;authStore.test.ts / auth store logout() revokes server-side and clears the local session;passed;frontend.json
+Frontend;Vitest QA;authStore.test.ts / auth store logout() still clears the session when the backend is down;passed;frontend.json
+Frontend;Vitest QA;ThemeProvider.test.tsx / ThemeProvider defaults to light when no preference is stored;passed;frontend.json
+Frontend;Vitest QA;ThemeProvider.test.tsx / ThemeProvider respects a stored preference;passed;frontend.json
+Frontend;Vitest QA;ThemeProvider.test.tsx / ThemeProvider toggle flips the theme, applies the class and persists;passed;frontend.json
+Frontend;Vitest QA;ResultMetrics.test.tsx / APP-14 value vectors and Pain Ã— Readiness renders real metrics, coverage and all labels in es;passed;frontend.json
+Frontend;Vitest QA;ResultMetrics.test.tsx / APP-14 value vectors and Pain Ã— Readiness renders real metrics, coverage and all labels in en;passed;frontend.json
+Frontend;Vitest QA;ResultMetrics.test.tsx / APP-14 value vectors and Pain Ã— Readiness renders real metrics, coverage and all labels in de;passed;frontend.json
+Frontend;Vitest QA;ResultMetrics.test.tsx / APP-14 value vectors and Pain Ã— Readiness renders real metrics, coverage and all labels in pt;passed;frontend.json
+Frontend;Vitest QA;ResultMetrics.test.tsx / APP-14 value vectors and Pain Ã— Readiness shows missing schema honestly in es with no zero bars or chart;passed;frontend.json
+Frontend;Vitest QA;ResultMetrics.test.tsx / APP-14 value vectors and Pain Ã— Readiness shows missing schema honestly in en with no zero bars or chart;passed;frontend.json
+Frontend;Vitest QA;ResultMetrics.test.tsx / APP-14 value vectors and Pain Ã— Readiness shows missing schema honestly in de with no zero bars or chart;passed;frontend.json
+Frontend;Vitest QA;ResultMetrics.test.tsx / APP-14 value vectors and Pain Ã— Readiness shows missing schema honestly in pt with no zero bars or chart;passed;frontend.json
+Frontend;Vitest QA;ResultMetrics.test.tsx / APP-14 value vectors and Pain Ã— Readiness uses server classification without rounding a near-boundary point into a different quadrant;passed;frontend.json
+Frontend;Vitest QA;ResultMetrics.test.tsx / shows zero and partial area coverage without publishing invented points;passed;frontend.json
+Frontend;Vitest QA;ResultMetrics.test.tsx / keeps server coordinates and paints Quick Wins above overlapping points;passed;frontend.json
+Backend dirigido;PostgreSQL QA;test_english_seed.EnglishSeedTests.test_custom_english_and_custom_spanish_are_not_overwritten;passed;"postgres-english.json; mismos siete casos de test_english_seed"
+Backend dirigido;PostgreSQL QA;test_english_seed.EnglishSeedTests.test_existing_fallback_repaired_in_place_without_operational_changes;passed;"postgres-english.json; mismos siete casos de test_english_seed"
+Backend dirigido;PostgreSQL QA;test_english_seed.EnglishSeedTests.test_existing_valid_english_is_not_replaced;passed;"postgres-english.json; mismos siete casos de test_english_seed"
+Backend dirigido;PostgreSQL QA;test_english_seed.EnglishSeedTests.test_fresh_seed_has_real_english_for_all_32_questions;passed;"postgres-english.json; mismos siete casos de test_english_seed"
+Backend dirigido;PostgreSQL QA;test_english_seed.EnglishSeedTests.test_missing_english_translation_is_filled_without_recreating_question;passed;"postgres-english.json; mismos siete casos de test_english_seed"
+Backend dirigido;PostgreSQL QA;test_english_seed.EnglishSeedTests.test_missing_source_kit_does_not_destroy_existing_translations;passed;"postgres-english.json; mismos siete casos de test_english_seed"
+Backend dirigido;PostgreSQL QA;test_english_seed.EnglishSeedTests.test_repeat_preserves_all_values_and_ids;passed;"postgres-english.json; mismos siete casos de test_english_seed"
+HTTP;API QA cinco usuarios;Login pro-admin;passed;http-recheck.json
+HTTP;API QA cinco usuarios;marketing English API 200;passed;http-recheck.json
+HTTP;API QA cinco usuarios;marketing all 16 English texts correct;passed;http-recheck.json
+HTTP;API QA cinco usuarios;marketing English block titles correct;passed;http-recheck.json
+HTTP;API QA cinco usuarios;operaciones English API 200;passed;http-recheck.json
+HTTP;API QA cinco usuarios;operaciones all 16 English texts correct;passed;http-recheck.json
+HTTP;API QA cinco usuarios;operaciones English block titles correct;passed;http-recheck.json
+HTTP;API QA cinco usuarios;Pro full results still authorized;passed;http-recheck.json
+HTTP;API QA cinco usuarios;Actual scores unchanged by translation repair;passed;http-recheck.json
+HTTP;API QA cinco usuarios;No invented initiatives;passed;http-recheck.json
+HTTP;API QA cinco usuarios;de preserved after English repair;passed;http-recheck.json
+HTTP;API QA cinco usuarios;pt preserved after English repair;passed;http-recheck.json
+HTTP;API QA cinco usuarios;Login free-admin;passed;http-recheck.json
+HTTP;API QA cinco usuarios;Free remains paywalled;passed;http-recheck.json
+HTTP;API QA cinco usuarios;Free real provisional result retained;passed;http-recheck.json
+HTTP;API QA cinco usuarios;Login sales-leader;passed;http-recheck.json
+HTTP;API QA cinco usuarios;Leader still excluded from global results;passed;http-recheck.json
+HTTP;API QA cinco usuarios;Catalog remains 132 and 528;passed;http-recheck.json
+HTTP;API QA cinco usuarios;Foreign keys valid;passed;http-recheck.json
+HTTP;API QA cinco usuarios;Integrity ok;passed;http-recheck.json
+Reemplazo SQL;PostgreSQL local;Synthetic source mirrors audited counts and old revision;passed;ensayo-postgresql.json
+Reemplazo SQL;PostgreSQL local;Wrong database rejected without mutation;passed;ensayo-postgresql.json
+Reemplazo SQL;PostgreSQL local;Unexpected table rejected;passed;ensayo-postgresql.json
+Reemplazo SQL;PostgreSQL local;Changed counts rejected;passed;ensayo-postgresql.json
+Reemplazo SQL;PostgreSQL local;External dependency prevents drop and rolls back;passed;ensayo-postgresql.json
+Reemplazo SQL;PostgreSQL local;Forced late failure restores all source rows and old schema/revision;passed;ensayo-postgresql.json
+Reemplazo SQL;PostgreSQL local;Atomic replacement succeeds on actual PostgreSQL;passed;ensayo-postgresql.json
+Reemplazo SQL;PostgreSQL local;"All 24 tables verified; operational tables empty";passed;ensayo-postgresql.json
+Reemplazo SQL;PostgreSQL local;Every catalog field and UUID exactly matches clean source;passed;ensayo-postgresql.json
+Reemplazo SQL;PostgreSQL local;Foreign keys validated;passed;ensayo-postgresql.json
+Reemplazo SQL;PostgreSQL local;Primary/unique/lookup indexes present;passed;ensayo-postgresql.json
+Reemplazo SQL;PostgreSQL local;Accidental second execution rejected;passed;ensayo-postgresql.json
+Reemplazo SQL;PostgreSQL local;Columns, nullability, foreign keys and declared indexes match current ORM;passed;ensayo-postgresql.json
+Build;Frontend QA;npm run build;passed;build.json
