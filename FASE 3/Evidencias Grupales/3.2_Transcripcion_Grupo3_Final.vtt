@@ -1,0 +1,334 @@
+WEBVTT
+
+NOTE TryAI Gap | Grupo 3 | Exposición del 26 de noviembre de 2026
+Las marcas de tiempo corresponden al video recortado de 7:40.
+Se corrigieron nombres y puntuación y se omitieron muletillas.
+Los corchetes indican una acción visible o palabras que no se distinguen.
+
+NOTE Pasajes reconstruidos
+De 00:02:17.600 a 00:04:03.600, el texto marcado como «guion original»
+proviene de Guion_Final_TryAI_Gap.md, láminas 5 a 8. Las marcas se
+aproximaron según las transiciones de la pantalla.
+
+1
+00:00:00.000 --> 00:00:12.720
+Vicente Cerda: Buenas tardes. Somos el grupo de Andrew Sandoval, Vicente
+Cerda, Adoniss Riquelme y Benjamín Abarca.
+
+2
+00:00:12.720 --> 00:00:19.520
+Vicente Cerda: Les vamos a presentar TryAI Gap, nuestro proyecto sobre
+diagnóstico de preparación para adoptar la inteligencia artificial.
+
+3
+00:00:19.520 --> 00:00:27.080
+Vicente Cerda: Imaginemos una empresa que quiere incorporar inteligencia
+artificial, pero todavía no sabe por dónde empezar.
+
+4
+00:00:27.080 --> 00:00:37.100
+Vicente Cerda: Finanzas y Operaciones pueden tener necesidades distintas y
+estar en niveles de preparación diferentes.
+
+5
+00:00:37.100 --> 00:00:45.940
+Vicente Cerda: TryAI Gap les permite responder un diagnóstico con
+criterios comunes, revisar dónde están las brechas y así compartir los
+resultados.
+
+6
+00:00:45.940 --> 00:00:50.220
+Vicente Cerda: Con esa información la empresa tiene una base para decidir
+qué áreas evaluar primero y qué capacidades necesita fortalecer.
+
+7
+00:00:50.220 --> 00:00:59.360
+Vicente Cerda: Vamos a dar un pequeño vistazo a lo que se puede hacer en
+TryAI Gap.
+
+8
+00:00:59.360 --> 00:01:06.100
+Vicente Cerda: Aquí vemos cómo la empresa puede organizar a las personas
+que participan.
+
+9
+00:01:06.100 --> 00:01:11.600
+Vicente Cerda: Desde esta pantalla podemos ver a los integrantes e
+invitar. Como ven, piden el nombre y el correo corporativo.
+
+10
+00:01:11.600 --> 00:01:19.660
+Vicente Cerda: [Parte del audio no se distingue.] Se puede guardar y se
+envía la invitación.
+
+11
+00:01:19.660 --> 00:01:28.340
+Vicente Cerda: Ahora pasamos al diagnóstico de madurez.
+
+12
+00:01:28.340 --> 00:01:31.300
+Vicente Cerda: Aquí se responde una pregunta.
+
+13
+00:01:33.860 --> 00:01:40.220
+Vicente Cerda: Como ven, se guardan las respuestas.
+
+14
+00:01:40.220 --> 00:01:46.100
+Vicente Cerda: Avancemos un poco más rápido para ver los resultados.
+
+15
+00:01:47.820 --> 00:01:55.400
+Vicente Cerda: Acá vemos muy por encima los resultados, que ayudan a
+detectar dónde conviene profundizar.
+
+16
+00:01:55.400 --> 00:02:04.620
+Vicente Cerda: Más adelante vamos a interpretarlos. [El final de la frase
+no se distingue.]
+
+17
+00:02:04.620 --> 00:02:17.600
+[Se ve la vista previa del informe en Resultados. No se distingue la voz.]
+
+18
+00:02:17.600 --> 00:02:23.600
+Lámina 5 (guion original): Recibimos una versión inicial de TryAI Gap y
+ajustamos nuestro plan.
+
+19
+00:02:23.600 --> 00:02:32.600
+Lámina 5 (guion original): Completamos funciones de acceso y colaboración,
+aplicamos las reglas del plan Free e integramos los resultados, el PDF y
+el listado de revisiones.
+
+20
+00:02:32.600 --> 00:02:36.600
+Lámina 5 (guion original): Con ese trabajo buscamos mejorar y validar la
+plataforma que recibimos.
+
+21
+00:02:36.600 --> 00:02:41.600
+Andrew Sandoval (guion original): Nosotros trabajamos con un enfoque
+incremental y nos organizamos por hitos.
+
+22
+00:02:41.600 --> 00:02:51.600
+Andrew Sandoval (guion original): Esta es la Carta Gantt que usamos para
+ordenar los plazos. Las X muestran en qué semanas planificamos cada
+actividad.
+
+23
+00:02:51.600 --> 00:02:58.600
+Andrew Sandoval (guion original): En CoreStream íbamos tomando las tareas
+y en GitHub registrábamos los cambios.
+
+24
+00:02:58.600 --> 00:03:06.600
+Andrew Sandoval (guion original): Documentamos el cierre técnico del Hito
+2 el 2 de noviembre, con el informe y la matriz de pruebas.
+
+25
+00:03:06.600 --> 00:03:13.600
+Andrew Sandoval (guion original): Para explicar cómo funciona nuestra
+aplicación, la podemos mirar en tres capas.
+
+26
+00:03:13.600 --> 00:03:19.600
+Andrew Sandoval (guion original): Usamos React y Vite para la interfaz web
+y Vercel para publicarla.
+
+27
+00:03:19.600 --> 00:03:27.600
+Andrew Sandoval (guion original): En Render alojamos la API de FastAPI,
+que recibe las solicitudes, verifica permisos y aplica las reglas de
+negocio.
+
+28
+00:03:27.600 --> 00:03:32.600
+Andrew Sandoval (guion original): Usamos PostgreSQL en Neon para guardar
+los datos de cada organización.
+
+29
+00:03:32.600 --> 00:03:40.600
+Andrew Sandoval (guion original): Si miramos la primera fila, vemos que la
+membresía conecta al usuario con su organización y registra su rol, estado
+y área.
+
+30
+00:03:40.600 --> 00:03:46.600
+Andrew Sandoval (guion original): Usamos esa información para comprobar
+permisos. Por ejemplo, un líder trabaja en sus áreas asignadas.
+
+31
+00:03:46.600 --> 00:03:54.600
+Andrew Sandoval (guion original): En la segunda fila vemos cómo guardamos
+los datos. Cada respuesta tiene una llave al diagnóstico y otra a la
+pregunta.
+
+32
+00:03:54.600 --> 00:03:58.600
+Andrew Sandoval (guion original): Así mantenemos como máximo una respuesta
+por pregunta y diagnóstico.
+
+33
+00:03:58.600 --> 00:04:03.600
+Andrew Sandoval (guion original): Ahora Benjamín va a mostrar cómo
+recuperamos una respuesta guardada y cómo se presentan los resultados del
+diagnóstico.
+
+34
+00:04:03.600 --> 00:04:10.600
+Benjamín Abarca: Bueno, lo primero son los permisos y el diagnóstico. En
+este caso vamos a hacer una prueba.
+
+35
+00:04:10.600 --> 00:04:17.920
+Benjamín Abarca: Vamos a cambiar una respuesta y guardar el cambio para
+ver cómo se mantiene la información en la página.
+
+36
+00:04:20.600 --> 00:04:28.160
+Benjamín Abarca: Cada persona inicia sesión con su propia cuenta y sus
+permisos dependen del rol que tenga dentro de la organización.
+
+37
+00:04:28.160 --> 00:04:30.880
+Benjamín Abarca: Por ejemplo, un líder puede trabajar en las áreas que
+tiene asignadas.
+
+38
+00:04:30.880 --> 00:04:35.480
+Benjamín Abarca: En este caso utilizamos una cuenta de prueba y entramos
+al cuestionario de madurez.
+
+39
+00:04:35.480 --> 00:04:42.680
+Benjamín Abarca: Modificamos la primera respuesta, relacionada con el
+inventario de fuentes de datos. Cambiamos su valor de uno a tres en una
+escala de cinco.
+
+40
+00:04:42.680 --> 00:04:51.160
+Benjamín Abarca: Cerramos sesión y al iniciar nuevamente podemos comprobar
+que la información se mantiene.
+
+41
+00:04:51.160 --> 00:04:55.400
+Benjamín Abarca: Esto ocurre porque las respuestas quedan almacenadas en
+la base de datos, asociadas al diagnóstico y a cada pregunta.
+
+42
+00:04:55.400 --> 00:05:01.320
+Benjamín Abarca: Además, el sistema registra qué usuario realizó la
+modificación, permitiendo recuperar el avance sin perder la información
+guardada.
+
+43
+00:05:01.320 --> 00:05:09.720
+Benjamín Abarca: A partir de las respuestas registradas, la aplicación
+calcula los resultados del diagnóstico y los representa mediante un
+gráfico de radar.
+
+44
+00:05:09.720 --> 00:05:12.720
+Benjamín Abarca: Aquí, en el apartado de resultados.
+
+45
+00:05:12.720 --> 00:05:18.960
+Benjamín Abarca: En nuestro ejemplo, el promedio general de 3,8 sobre 5
+corresponde al nivel de madurez Gestionado.
+
+46
+00:05:18.960 --> 00:05:25.080
+Benjamín Abarca: En la dimensión de Datos vemos una puntuación de 3,5,
+inferior a Talento y Procesos, que alcanzan 4,0.
+
+47
+00:05:25.400 --> 00:05:31.400
+Benjamín Abarca: Esto permite identificar áreas donde la organización
+podría mejorar su preparación antes de implementar proyectos de
+inteligencia artificial.
+
+48
+00:05:31.400 --> 00:05:37.400
+Benjamín Abarca: Finalmente, podemos descargar el informe en formato PDF,
+que incluye los resultados y gráficos del diagnóstico.
+
+49
+00:05:37.400 --> 00:05:44.400
+Benjamín Abarca: De esta manera, la empresa puede conservar el documento y
+compartirlo con otras personas sin que necesiten acceder directamente a la
+plataforma.
+
+50
+00:05:44.400 --> 00:05:49.400
+Benjamín Abarca: Ahora nuestro compañero va a continuar con la siguiente
+parte.
+
+51
+00:05:52.400 --> 00:05:59.400
+Adoniss Riquelme: Como prueba de calidad, [inaudible].
+
+52
+00:05:59.400 --> 00:06:04.400
+Adoniss Riquelme: Partimos con cinco respuestas de madurez guardadas e
+intentamos guardar una sexta.
+
+53
+00:06:04.400 --> 00:06:12.400
+Adoniss Riquelme: El backend rechazó el sexto intento, como se muestra en
+la imagen.
+
+54
+00:06:12.400 --> 00:06:20.400
+Adoniss Riquelme: Con esto pudimos terminar el Hito 2 y seguir con el Hito
+3.
+
+55
+00:06:22.400 --> 00:06:34.220
+Adoniss Riquelme: En el cierre dejamos un producto que se puede demostrar,
+como mostró mi compañero, con la gestión de equipos, diagnóstico,
+resultados y un informe.
+
+56
+00:06:34.220 --> 00:06:45.460
+Adoniss Riquelme: Respaldamos el trabajo con la documentación técnica, el
+informe y las pruebas.
+
+57
+00:06:45.460 --> 00:06:52.160
+Adoniss Riquelme: Como tuvimos dificultades de coordinación [inaudible],
+congelamos el desarrollo de nuevas funcionalidades.
+
+58
+00:06:52.160 --> 00:06:57.240
+Adoniss Riquelme: Como el doble factor de autenticación, el catálogo, el
+historial o la consultoría.
+
+59
+00:06:57.240 --> 00:07:05.500
+Adoniss Riquelme: Para mostrar cómo trabajamos, lo podemos demostrar
+mediante [inaudible].
+
+60
+00:07:05.500 --> 00:07:20.060
+Adoniss Riquelme: Como conclusión, TryAI Gap ayuda a una empresa a saber
+con qué capacidades cuenta y qué áreas necesita revisar antes de adoptar
+IA en su plataforma web o aplicación móvil.
+
+61
+00:07:20.060 --> 00:07:30.620
+Adoniss Riquelme: Partimos de una plataforma existente e integramos
+mejoras que permiten organizar el trabajo, guardar el diagnóstico y
+compartir sus resultados.
+
+62
+00:07:30.620 --> 00:07:34.340
+Adoniss Riquelme: Eso permite que las empresas puedan mejorar lo que
+tienen actualmente.
+
+63
+00:07:34.340 --> 00:07:39.250
+Adoniss Riquelme: Con esto finalizamos nuestro proyecto de TryAI Gap y
+quedamos atentos a las preguntas.
