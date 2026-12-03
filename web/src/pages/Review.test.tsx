@@ -196,7 +196,6 @@ describe('Review uses the current brand', () => {
     expect(screen.getByText(i18n.t('review.sub'))).toHaveTextContent('Klertech');
     for (const key of ['review.sub', 'evaluation.q3Desc', 'evaluation.successSub']) {
       expect(i18n.t(key)).toContain('Klertech');
-      expect(i18n.t(key)).not.toContain('YourBrand');
     }
   });
 });

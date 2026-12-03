@@ -1,7 +1,7 @@
 {
-  "appName": "YourBrand",
+  "appName": "TryAI GAP",
   "appSub": "AI Assessment",
-  "poweredBy": "Basado en la metodología YourBrand · 7 módulos",
+  "poweredBy": "Basado en la metodología TryAI GAP · 7 módulos",
   "dataResidency": "Datos en UK · UK GDPR-ready",
   "nav": {
     "group_main": "Diagnóstico",
@@ -21,7 +21,7 @@
   },
   "login": {
     "title": "Diagnostica tu IA con método.",
-    "sub": "Un assessment guiado, opcionalmente supervisado por consultores YourBrand, basado en una metodología de 7 módulos.",
+    "sub": "Un assessment guiado, opcionalmente supervisado por consultores TryAI GAP, basado en una metodología de 7 módulos.",
     "email": "Tu email corporativo",
     "send": "Enviar magic link",
     "orInvite": "¿Tienes link de invitación de un consultor?",
@@ -95,10 +95,10 @@
   },
   "landing": {
     "navLogin": "Acceder",
-    "eyebrow": "Metodología YourBrand · 7 módulos · sector-agnóstica",
+    "eyebrow": "Metodología TryAI GAP · 7 módulos · sector-agnóstica",
     "h1Pre": "El momento de la IA es ahora.",
     "h1Em": "Hacerla bien, no es obvio.",
-    "sub": "Entre el 70% y el 85% de los proyectos de IA empresarial no entregan el valor esperado. La causa rara vez es la tecnología — es el método. Esta plataforma traduce la metodología que usan los consultores de YourBrand en un assessment guiado, opcionalmente supervisado, que tu organización puede recorrer en semanas en lugar de meses.",
+    "sub": "Entre el 70% y el 85% de los proyectos de IA empresarial no entregan el valor esperado. La causa rara vez es la tecnología — es el método. Esta plataforma traduce la metodología que usan los consultores de TryAI GAP en un assessment guiado, opcionalmente supervisado, que tu organización puede recorrer en semanas en lugar de meses.",
     "ctaPrimary": "Comienza gratis",
     "ctaSecondary": "Ver la metodología",
     "trustLabel": "Compatible con",
@@ -205,7 +205,7 @@
         "name": "Diagnóstico estratégico",
         "price": "Desde US$ 19.400",
         "priceNote": "4 semanas",
-        "meta": "M1 + M2 + M3 con equipo YourBrand",
+        "meta": "M1 + M2 + M3 con equipo TryAI GAP",
         "features": [
           "Diagnóstico de madurez con consultor sénior",
           "Mapa de oportunidades documentado y priorizado",
@@ -236,7 +236,7 @@
     "finalTitle": "La inversión que tu organización haga en IA en los próximos 18 meses definirá su posición competitiva en los próximos cinco años.",
     "finalSub": "Cómo la haga, también. Empieza con un assessment guiado y descubre dónde está tu organización en el mapa.",
     "finalCta": "Quiero contratar el servicio de consultoría ahora",
-    "footer": "© 2026 YourBrand · Metodología propietaria · Datos en UK",
+    "footer": "© 2026 TryAI GAP · Metodología propietaria · Datos en UK",
     "footerLinks": {
       "terms": "Términos y Condiciones",
       "privacy": "Privacidad",
@@ -247,15 +247,15 @@
   "terms": {
     "title": "Términos y Condiciones de Uso",
     "lastUpdated": "Última actualización: 5 de mayo de 2026",
-    "intro": "Estos Términos y Condiciones (los \"Términos\") regulan el uso del servicio YourBrand AI Assessment (el \"Servicio\") provisto por YourBrand Ltd. (\"YourBrand\"). Al crear una cuenta, contratar el Servicio o efectuar el pago, el cliente (\"Cliente\") declara haber leído, comprendido y aceptado estos Términos en su totalidad.",
+    "intro": "Estos Términos y Condiciones (los \"Términos\") regulan el uso del servicio TryAI GAP AI Assessment (el \"Servicio\") provisto por TryAI GAP Ltd. (\"TryAI GAP\"). Al crear una cuenta, contratar el Servicio o efectuar el pago, el cliente (\"Cliente\") declara haber leído, comprendido y aceptado estos Términos en su totalidad.",
     "sections": [
       {
         "h": "1. Naturaleza del Servicio",
-        "p": "El Servicio consiste en una plataforma web que aplica la metodología YourBrand de implementación de IA en siete módulos. Comprende cuestionarios estructurados, generación de diagnósticos automatizados, dashboard de resultados, informe ejecutivo y, opcionalmente, sesiones de revisión y acompañamiento con consultores YourBrand. El Servicio se entrega \"tal cual\" (AS IS) bajo el modelo de Software como Servicio (SaaS)."
+        "p": "El Servicio consiste en una plataforma web que aplica la metodología TryAI GAP de implementación de IA en siete módulos. Comprende cuestionarios estructurados, generación de diagnósticos automatizados, dashboard de resultados, informe ejecutivo y, opcionalmente, sesiones de revisión y acompañamiento con consultores TryAI GAP. El Servicio se entrega \"tal cual\" (AS IS) bajo el modelo de Software como Servicio (SaaS)."
       },
       {
         "h": "2. Licencia de uso de la metodología y propiedad intelectual",
-        "p": "La metodología, los cuestionarios, las matrices de scoring, las plantillas, los catálogos de casos de uso, los textos del whitepaper y todo material derivado son propiedad intelectual exclusiva de YourBrand y/o sus licenciantes. Al contratar el Servicio, YourBrand otorga al Cliente una licencia no exclusiva, no transferible, revocable y limitada a la duración del contrato, exclusivamente para uso interno del Cliente. Queda prohibido reproducir, copiar, redistribuir, vender, sublicenciar, traducir o crear obras derivadas de cualquier elemento de la metodología, así como usar la metodología para prestar servicios de consultoría a terceros. La marca \"YourBrand\" y la metodología YourBrand están protegidas por derechos de autor."
+        "p": "La metodología, los cuestionarios, las matrices de scoring, las plantillas, los catálogos de casos de uso, los textos del whitepaper y todo material derivado son propiedad intelectual exclusiva de TryAI GAP y/o sus licenciantes. Al contratar el Servicio, TryAI GAP otorga al Cliente una licencia no exclusiva, no transferible, revocable y limitada a la duración del contrato, exclusivamente para uso interno del Cliente. Queda prohibido reproducir, copiar, redistribuir, vender, sublicenciar, traducir o crear obras derivadas de cualquier elemento de la metodología, así como usar la metodología para prestar servicios de consultoría a terceros. La marca \"TryAI GAP\" y la metodología TryAI GAP están protegidas por derechos de autor."
       },
       {
         "h": "3. Política de no devolución",
@@ -263,31 +263,31 @@
       },
       {
         "h": "4. Confidencialidad",
-        "p": "Cada parte se compromete a mantener confidencial toda información no pública recibida de la otra parte, sea oral, escrita, electrónica o en cualquier otro soporte, incluyendo respuestas al cuestionario, evidencias documentales, planes estratégicos, datos financieros y resultados del diagnóstico. La obligación de confidencialidad permanece vigente durante la relación contractual y por cinco (5) años posteriores a su terminación. YourBrand implementa controles administrativos, físicos y técnicos para proteger la información del Cliente, incluyendo cifrado en tránsito y en reposo, segregación lógica de datos y acceso por principio de mínimo privilegio."
+        "p": "Cada parte se compromete a mantener confidencial toda información no pública recibida de la otra parte, sea oral, escrita, electrónica o en cualquier otro soporte, incluyendo respuestas al cuestionario, evidencias documentales, planes estratégicos, datos financieros y resultados del diagnóstico. La obligación de confidencialidad permanece vigente durante la relación contractual y por cinco (5) años posteriores a su terminación. TryAI GAP implementa controles administrativos, físicos y técnicos para proteger la información del Cliente, incluyendo cifrado en tránsito y en reposo, segregación lógica de datos y acceso por principio de mínimo privilegio."
       },
       {
         "h": "5. Tratamiento de datos personales",
-        "p": "Cuando el Servicio implique el tratamiento de datos personales, el Cliente actúa como Responsable del Tratamiento (Controller) y YourBrand actúa como Encargado del Tratamiento (Processor). El tratamiento se realiza conforme al UK GDPR, la Data Protection Act 2018 y, cuando corresponda, al EU GDPR. Los datos se alojan en infraestructura ubicada en Reino Unido. El Cliente es responsable de obtener todos los consentimientos necesarios de las personas cuyos datos sean cargados a la plataforma. Existe un Data Processing Agreement (DPA) disponible bajo solicitud."
+        "p": "Cuando el Servicio implique el tratamiento de datos personales, el Cliente actúa como Responsable del Tratamiento (Controller) y TryAI GAP actúa como Encargado del Tratamiento (Processor). El tratamiento se realiza conforme al UK GDPR, la Data Protection Act 2018 y, cuando corresponda, al EU GDPR. Los datos se alojan en infraestructura ubicada en Reino Unido. El Cliente es responsable de obtener todos los consentimientos necesarios de las personas cuyos datos sean cargados a la plataforma. Existe un Data Processing Agreement (DPA) disponible bajo solicitud."
       },
       {
         "h": "6. Sin garantía de propósito ni de resultados",
-        "p": "El Servicio se proporciona sin garantías expresas o implícitas de ninguna naturaleza, incluyendo sin limitación las garantías de comerciabilidad, idoneidad para un propósito particular, no infracción, exactitud, integridad, ausencia de errores o continuidad. YourBrand no garantiza que el Servicio satisfaga necesidades específicas del Cliente, ni que la aplicación de la metodología produzca resultados financieros, operativos, regulatorios o estratégicos determinados. El Servicio es de naturaleza consultiva y referencial; toda decisión de negocio y toda implementación práctica derivada de su uso son responsabilidad exclusiva del Cliente. Los rangos de retorno mencionados en materiales comerciales son indicativos y no constituyen una promesa de desempeño."
+        "p": "El Servicio se proporciona sin garantías expresas o implícitas de ninguna naturaleza, incluyendo sin limitación las garantías de comerciabilidad, idoneidad para un propósito particular, no infracción, exactitud, integridad, ausencia de errores o continuidad. TryAI GAP no garantiza que el Servicio satisfaga necesidades específicas del Cliente, ni que la aplicación de la metodología produzca resultados financieros, operativos, regulatorios o estratégicos determinados. El Servicio es de naturaleza consultiva y referencial; toda decisión de negocio y toda implementación práctica derivada de su uso son responsabilidad exclusiva del Cliente. Los rangos de retorno mencionados en materiales comerciales son indicativos y no constituyen una promesa de desempeño."
       },
       {
         "h": "7. Limitación de responsabilidad",
-        "p": "En la máxima medida permitida por la ley aplicable, la responsabilidad acumulada total de YourBrand por cualquier reclamación derivada o relacionada con estos Términos o con el Servicio quedará limitada al monto efectivamente pagado por el Cliente a YourBrand en los doce (12) meses anteriores al evento que originó la reclamación. En ningún caso YourBrand será responsable por daños indirectos, incidentales, consecuenciales, especiales, ejemplares o punitivos, lucro cesante, pérdida de ingresos, pérdida de oportunidad de negocio, pérdida de datos o costos de sustitución, aun cuando hubiese sido advertido de la posibilidad de tales daños."
+        "p": "En la máxima medida permitida por la ley aplicable, la responsabilidad acumulada total de TryAI GAP por cualquier reclamación derivada o relacionada con estos Términos o con el Servicio quedará limitada al monto efectivamente pagado por el Cliente a TryAI GAP en los doce (12) meses anteriores al evento que originó la reclamación. En ningún caso TryAI GAP será responsable por daños indirectos, incidentales, consecuenciales, especiales, ejemplares o punitivos, lucro cesante, pérdida de ingresos, pérdida de oportunidad de negocio, pérdida de datos o costos de sustitución, aun cuando hubiese sido advertido de la posibilidad de tales daños."
       },
       {
         "h": "8. Disponibilidad del Servicio",
-        "p": "YourBrand realizará esfuerzos razonables para mantener el Servicio disponible, pero no garantiza disponibilidad ininterrumpida. Pueden ocurrir interrupciones programadas para mantenimiento, actualizaciones o por causas de fuerza mayor. El Servicio puede modificarse, suspenderse o discontinuarse, total o parcialmente, en cualquier momento, con aviso razonable cuando sea factible."
+        "p": "TryAI GAP realizará esfuerzos razonables para mantener el Servicio disponible, pero no garantiza disponibilidad ininterrumpida. Pueden ocurrir interrupciones programadas para mantenimiento, actualizaciones o por causas de fuerza mayor. El Servicio puede modificarse, suspenderse o discontinuarse, total o parcialmente, en cualquier momento, con aviso razonable cuando sea factible."
       },
       {
         "h": "9. Suspensión y terminación",
-        "p": "YourBrand podrá suspender o terminar el acceso del Cliente al Servicio en caso de incumplimiento material de estos Términos, uso indebido, intento de ingeniería inversa, vulneración de los derechos de propiedad intelectual o impago. Cualquiera de las partes podrá terminar la relación por incumplimiento material de la otra, previa notificación con treinta (30) días de antelación durante los cuales podrá subsanarse la causa de terminación. La terminación no genera obligación de reembolso conforme a la cláusula 3."
+        "p": "TryAI GAP podrá suspender o terminar el acceso del Cliente al Servicio en caso de incumplimiento material de estos Términos, uso indebido, intento de ingeniería inversa, vulneración de los derechos de propiedad intelectual o impago. Cualquiera de las partes podrá terminar la relación por incumplimiento material de la otra, previa notificación con treinta (30) días de antelación durante los cuales podrá subsanarse la causa de terminación. La terminación no genera obligación de reembolso conforme a la cláusula 3."
       },
       {
         "h": "10. Modificación de los Términos",
-        "p": "YourBrand podrá actualizar estos Términos en cualquier momento. Las modificaciones materiales serán notificadas con al menos treinta (30) días de antelación a través de la plataforma o por correo electrónico al Cliente. El uso continuado del Servicio luego de la fecha efectiva de la modificación constituye aceptación de los nuevos Términos."
+        "p": "TryAI GAP podrá actualizar estos Términos en cualquier momento. Las modificaciones materiales serán notificadas con al menos treinta (30) días de antelación a través de la plataforma o por correo electrónico al Cliente. El uso continuado del Servicio luego de la fecha efectiva de la modificación constituye aceptación de los nuevos Términos."
       },
       {
         "h": "11. Ley aplicable y jurisdicción",
@@ -295,11 +295,11 @@
       },
       {
         "h": "12. Disposiciones generales",
-        "p": "Si alguna disposición de estos Términos resulta inválida o inaplicable, las demás disposiciones permanecerán en pleno vigor. La falta de ejercicio de un derecho por parte de YourBrand no implica renuncia al mismo. El Cliente no podrá ceder estos Términos sin consentimiento previo y por escrito de YourBrand. Estos Términos, junto con la Política de Privacidad y, cuando aplique, el DPA, constituyen el acuerdo íntegro entre las partes con respecto al objeto del Servicio."
+        "p": "Si alguna disposición de estos Términos resulta inválida o inaplicable, las demás disposiciones permanecerán en pleno vigor. La falta de ejercicio de un derecho por parte de TryAI GAP no implica renuncia al mismo. El Cliente no podrá ceder estos Términos sin consentimiento previo y por escrito de TryAI GAP. Estos Términos, junto con la Política de Privacidad y, cuando aplique, el DPA, constituyen el acuerdo íntegro entre las partes con respecto al objeto del Servicio."
       },
       {
         "h": "13. Contacto",
-        "p": "Para cualquier consulta sobre estos Términos puedes contactar al equipo legal de YourBrand en legal@yourbrand.example o en la dirección registrada del responsable del tratamiento."
+        "p": "Para cualquier consulta sobre estos Términos puedes contactar al equipo legal de TryAI GAP en legal@yourbrand.example o en la dirección registrada del responsable del tratamiento."
       }
     ],
     "back": "Volver",
@@ -368,7 +368,7 @@
     "baseDesc": "Acceso completo: M1 + M2 + M5, cuestionarios, dashboard, asistente IA, informe PDF.",
     "baseIncluded": "Incluido siempre",
     "finalReportTitle": "Validación del informe final por consultor",
-    "finalReportDesc": "Un consultor YourBrand revisa, calibra y enriquece tu informe ejecutivo antes de la entrega.",
+    "finalReportDesc": "Un consultor TryAI GAP revisa, calibra y enriquece tu informe ejecutivo antes de la entrega.",
     "areasTitle": "Áreas funcionales del assessment",
     "areasSub": "Activa las áreas que quieras evaluar y elige qué nivel de acompañamiento humano agregar.",
     "activate": "Activar área",
@@ -414,7 +414,7 @@
     "cardCvc": "CVC",
     "billingEmail": "Email de facturación",
     "distributorTitle": "Código de distribuidor",
-    "distributorDesc": "¿Llegaste a través de un partner YourBrand? Aplica tu código y recibe 10% de descuento.",
+    "distributorDesc": "¿Llegaste a través de un partner TryAI GAP? Aplica tu código y recibe 10% de descuento.",
     "distributorPh": "Ej. ALLX-PARTNER-2026",
     "apply": "Aplicar",
     "remove": "Quitar",
@@ -423,7 +423,7 @@
     "payCta": "Pagar US$ {{amount}}",
     "securedBy": "Procesado por Stripe · pago 100% seguro · cumplimiento PCI-DSS",
     "successTitle": "Pago confirmado",
-    "successSub": "¡Bienvenido a YourBrand AI Assessment! Te enviamos la factura a tu email. Tu paquete ya está activo.",
+    "successSub": "¡Bienvenido a TryAI GAP AI Assessment! Te enviamos la factura a tu email. Tu paquete ya está activo.",
     "goHome": "Ir a la pantalla de inicio",
     "stripeNote": "Demo: cualquier dato funciona. En producción esto es un Stripe Element seguro.",
     "simBadge": "Simulación",
@@ -444,7 +444,7 @@
     "missingPayment": "No encontramos el pago asociado a esta sesión."
   },
   "assistant": {
-    "title": "Asistente YourBrand",
+    "title": "Asistente TryAI GAP",
     "sub": "IA en contexto de tu assessment · respuestas referenciales",
     "welcome": "Hola Max 👋 soy el asistente de tu assessment de IA. Puedo ayudarte a entender preguntas, priorizar áreas, comparar tu readiness con benchmarks o resumir tu progreso. ¿Por dónde empezamos?",
     "placeholder": "Escribe tu pregunta...",
@@ -872,7 +872,7 @@
     "preview": "Vista previa del mensaje",
     "send": "Enviar al WhatsApp del líder",
     "cancel": "Cancelar",
-    "sample": "Hola Margaret 👋 soy el agente YourBrand. Te paso 1 de 4 preguntas del Bloque A · Datos comerciales. ¿En qué nivel estás del 1 al 5? \"Tenemos un CRM corporativo único con adopción mayor al 80%...\""
+    "sample": "Hola Margaret 👋 soy el agente TryAI GAP. Te paso 1 de 4 preguntas del Bloque A · Datos comerciales. ¿En qué nivel estás del 1 al 5? \"Tenemos un CRM corporativo único con adopción mayor al 80%...\""
   },
   "examples": {
     "org": {
@@ -912,7 +912,7 @@
     "teamRole": "Líder",
     "teamRoleUnassigned": "Sin asignar",
     "consultant": "P. Holloway",
-    "consultantOrg": "P. Holloway · YourBrand",
+    "consultantOrg": "P. Holloway · TryAI GAP",
     "sessionDate": "12 mayo 2026 · 15:00 BST",
     "sessionMeta": "P. Holloway · 60 min · Google Meet",
     "residencyCity": "Reino Unido (Londres · AWS eu-west-2)",
